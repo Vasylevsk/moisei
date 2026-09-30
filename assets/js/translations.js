@@ -1255,7 +1255,7 @@ const translations = {
     "food.extras.bread": "Хліб",
     "food.extras.bread.price": "£2.00",
 
-    "food.sushi.philadelphia-classic": "Филадельфия Класична",
+    "food.sushi.philadelphia-classic": "Філадельфія класична",
     "food.sushi.philadelphia-classic.price": "£12.00",
     "food.sushi.philadelphia-classic.desc":
       "Рис, норі, крем-сир, авокадо, лосось, огірок.",
@@ -1266,7 +1266,7 @@ const translations = {
     "food.sushi.philadelphia-tuna": "Філадельфія з тунцем",
     "food.sushi.philadelphia-tuna.price": "£12.00",
     "food.sushi.philadelphia-tuna.desc":
-      "Свіжа вариація ролу Філадельфія з тунцем замість лосося.",
+      "Свіжа варіація ролу Філадельфія з тунцем замість лосося.",
     "food.sushi.philadelphia-prawns": "Філадельфія з креветкою",
     "food.sushi.philadelphia-prawns.price": "£12.00",
     "food.sushi.philadelphia-prawns.desc":
